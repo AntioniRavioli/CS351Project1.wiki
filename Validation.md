@@ -18,3 +18,5 @@
 - It's telling me to use heading sizes for ALL articles and sections 
 - It's telling me to consider specifying which language to use such as English 
 ![shopval](https://github.com/AntioniRavioli/CS351Project1/assets/108602442/d3ecef65-660c-4932-ae20-dd65d203fe21)
+## Validation of ALL CSS Pages
+![homecss](https://github.com/AntioniRavioli/CS351Project1/assets/108602442/e4978363-72b5-4f5e-837e-5ad471bba5a5)
